@@ -1,0 +1,816 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+.firebase/hosting..cache
+.firebaserc
+.gitignore
+404.html
+firebase.json
+index.html
+package.json
+public/favicon.ico
+public/index.html
+public/logo192.png
+public/logo512.png
+public/manifest.json
+public/robots.txt
+README.md
+src/App.css
+src/App.js
+src/components/Create.js
+src/components/Edit.js
+src/components/Show.js
+src/firebaseConfig/firebase.js
+src/index.css
+src/index.js
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path=".firebase/hosting..cache">
+repomix-output.xml,1762204414707,846de1635f56cd287016f5ec4c3f2489d54d58b8532c950c6c2faa05a9103635
+README.md,1648087069000,a283ae11ab6018885ede57b9ed6d5d4c6603860bc8efcc669792684054d87a1d
+package.json,1648087069000,2ca8ac03f091c11172e7c7a4f5ed88f681ec3afc7e17e87b212b8e1f47a4f0cc
+package-lock.json,1762193909580,18c0b644b178ac83bdea7a1e2a550afad7c86469129e2a1da8e84526a4677ab0
+index.html,1762217046080,6767ec4558148e1a204d328bb8c6dedd5b0d4a752f7e5523168b5e3a5a127498
+404.html,1762217045893,762bf484ba67404bd1a3b181546ea28d60dfddf18e9dd4795d8d25bcf3c1a890
+src/index.js,1648087069000,d653cce52ea906ba526d0b81870d9bd7e7b84051c49ccaf27cd386e7923ca9f1
+src/index.css,1648087069000,2d64a878453278cd18e9b0bbc403546e07ce525c5efb1cb0e03bf63383e9933c
+src/App.js,1648087069000,9f5050e701ab002e813849738b8810e83809b720fbae5e1061d6a2544ca5863a
+src/App.css,1648087069000,3c121fed6cede9eb93ecfc5515000d746a7b5637d7a80b2e6d16efcd3dfe5de6
+src/firebaseConfig/firebase.js,1762202703516,9586cd3a0b2156220dd01501d7e8d659391cf63d86842c3c3a0583fcf06396ef
+src/components/Show.js,1648087069000,cd18c86cb5e5cd0448a2b50a5b687f7a2705ea909d0e6b34b3eeddf7ff754efe
+src/components/Edit.js,1648087069000,d71b309d9080895256546a9af45ce3aaf2e9e611e59745bf57757faa8c38cdbc
+src/components/Create.js,1648087069000,3f7f3ecc9a3c77931f39438db68d14dcb3d368f8d30cd33f91cfb682ae357c61
+public/robots.txt,1648087069000,bfe106a3fb878dc83461c86818bf74fc1bdc7f28538ba613cd3e775516ce8b49
+public/manifest.json,1648087069000,ee04fb47e525c67d8424ffe9b4d8a8a24e434504478afca4e0ca602146836d4c
+public/logo512.png,1648087069000,212b102aa09e51b3b3e06647e81f7801a61333e171f6582e8124379aabccb41d
+public/logo192.png,1648087069000,79e2b749561016bc8af300ea19f48347ceed3cb1a54f48ae456172eca45e08f0
+public/index.html,1648087069000,b6c369a9f7c46768b43be3c36292ac79abdf1df8174b37ee6d93ee6f7c2fed44
+public/favicon.ico,1648087069000,27edce7be5922cf0bef7d4136f69b5bfbdd5bf8c13c7b026f71187d41a00aa7d
+build/robots.txt,1648087069000,bfe106a3fb878dc83461c86818bf74fc1bdc7f28538ba613cd3e775516ce8b49
+build/manifest.json,1648087069000,ee04fb47e525c67d8424ffe9b4d8a8a24e434504478afca4e0ca602146836d4c
+build/logo512.png,1648087069000,212b102aa09e51b3b3e06647e81f7801a61333e171f6582e8124379aabccb41d
+build/logo192.png,1648087069000,79e2b749561016bc8af300ea19f48347ceed3cb1a54f48ae456172eca45e08f0
+build/index.html,1762202911093,4c7c67801abd13bfd851f9d26ad366972f6150727db0f228a6487c96b4ba1a5f
+build/favicon.ico,1648087069000,27edce7be5922cf0bef7d4136f69b5bfbdd5bf8c13c7b026f71187d41a00aa7d
+build/asset-manifest.json,1762202911093,5e8b355efca0ec596170011f3e3268c02f007c852f7c9646e6fad5feaa56fdeb
+build/static/js/main.74b80127.js.map,1762202911111,a4e72948341382fefb88ccef2719b4cc5b0809814de8b2f5c756fae65c19d2f5
+build/static/js/main.74b80127.js.LICENSE.txt,1762202911111,3ad75c7192fc0fd20503eeb6c16d5d64ace0a42e7909b525cdde4b20a3982cee
+build/static/js/main.74b80127.js,1762202911111,4f480efa685200e1e3027262e1d87f40ad6ec7a39b162dd99fb8890e9213932a
+build/static/css/main.04179b6f.css.map,1762202911111,d463af97070fcd985456999676115a0a4c8009d2ba730ccca36d30d90f85ac9e
+build/static/css/main.04179b6f.css,1762202911111,4f71b2d34dede1d52c6613ca38313b5f50f9dfcc67da610c29b82c1dd50b688b
+</file>
+
+<file path=".firebaserc">
+{
+  "projects": {
+    "default": "projectnew-434aa"
+  }
+}
+</file>
+
+<file path=".gitignore">
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+</file>
+
+<file path="404.html">
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page Not Found</title>
+
+    <style media="screen">
+      body { background: #ECEFF1; color: rgba(0,0,0,0.87); font-family: Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; }
+      #message { background: white; max-width: 360px; margin: 100px auto 16px; padding: 32px 24px 16px; border-radius: 3px; }
+      #message h3 { color: #888; font-weight: normal; font-size: 16px; margin: 16px 0 12px; }
+      #message h2 { color: #ffa100; font-weight: bold; font-size: 16px; margin: 0 0 8px; }
+      #message h1 { font-size: 22px; font-weight: 300; color: rgba(0,0,0,0.6); margin: 0 0 16px;}
+      #message p { line-height: 140%; margin: 16px 0 24px; font-size: 14px; }
+      #message a { display: block; text-align: center; background: #039be5; text-transform: uppercase; text-decoration: none; color: white; padding: 16px; border-radius: 4px; }
+      #message, #message a { box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); }
+      #load { color: rgba(0,0,0,0.4); text-align: center; font-size: 13px; }
+      @media (max-width: 600px) {
+        body, #message { margin-top: 0; background: white; box-shadow: none; }
+        body { border-top: 16px solid #ffa100; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="message">
+      <h2>404</h2>
+      <h1>Page Not Found</h1>
+      <p>The specified file was not found on this website. Please check the URL for mistakes and try again.</p>
+      <h3>Why am I seeing this?</h3>
+      <p>This page was generated by the Firebase Command-Line Interface. To modify it, edit the <code>404.html</code> file in your project's configured <code>public</code> directory.</p>
+    </div>
+  </body>
+</html>
+</file>
+
+<file path="firebase.json">
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
+</file>
+
+<file path="index.html">
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Welcome to Firebase Hosting</title>
+
+    <!-- update the version number as needed -->
+    <script defer src="/__/firebase/12.5.0/firebase-app-compat.js"></script>
+    <!-- include only the Firebase features as you need -->
+    <script defer src="/__/firebase/12.5.0/firebase-auth-compat.js"></script>
+    <script defer src="/__/firebase/12.5.0/firebase-database-compat.js"></script>
+    <script defer src="/__/firebase/12.5.0/firebase-firestore-compat.js"></script>
+    <script defer src="/__/firebase/12.5.0/firebase-functions-compat.js"></script>
+    <script defer src="/__/firebase/12.5.0/firebase-messaging-compat.js"></script>
+    <script defer src="/__/firebase/12.5.0/firebase-storage-compat.js"></script>
+    <script defer src="/__/firebase/12.5.0/firebase-analytics-compat.js"></script>
+    <script defer src="/__/firebase/12.5.0/firebase-remote-config-compat.js"></script>
+    <script defer src="/__/firebase/12.5.0/firebase-performance-compat.js"></script>
+    <!-- 
+      initialize the SDK after all desired features are loaded, set useEmulator to false
+      to avoid connecting the SDK to running emulators.
+    -->
+    <script defer src="/__/firebase/init.js?useEmulator=true"></script>
+
+    <style media="screen">
+      body { background: #ECEFF1; color: rgba(0,0,0,0.87); font-family: Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; }
+      #message { background: white; max-width: 360px; margin: 100px auto 16px; padding: 32px 24px; border-radius: 3px; }
+      #message h2 { color: #ffa100; font-weight: bold; font-size: 16px; margin: 0 0 8px; }
+      #message h1 { font-size: 22px; font-weight: 300; color: rgba(0,0,0,0.6); margin: 0 0 16px;}
+      #message p { line-height: 140%; margin: 16px 0 24px; font-size: 14px; }
+      #message a { display: block; text-align: center; background: #039be5; text-transform: uppercase; text-decoration: none; color: white; padding: 16px; border-radius: 4px; }
+      #message, #message a { box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); }
+      #load { color: rgba(0,0,0,0.4); text-align: center; font-size: 13px; }
+      @media (max-width: 600px) {
+        body, #message { margin-top: 0; background: white; box-shadow: none; }
+        body { border-top: 16px solid #ffa100; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="message">
+      <h2>Welcome</h2>
+      <h1>Firebase Hosting Setup Complete</h1>
+      <p>You're seeing this because you've successfully setup Firebase Hosting. Now it's time to go build something extraordinary!</p>
+      <a target="_blank" href="https://firebase.google.com/docs/hosting/">Open Hosting Documentation</a>
+    </div>
+    <p id="load">Firebase SDK Loading&hellip;</p>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        const loadEl = document.querySelector('#load');
+        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
+        // // The Firebase SDK is initialized and available here!
+        //
+        // firebase.auth().onAuthStateChanged(user => { });
+        // firebase.database().ref('/path/to/ref').on('value', snapshot => { });
+        // firebase.firestore().doc('/foo/bar').get().then(() => { });
+        // firebase.functions().httpsCallable('yourFunction')().then(() => { });
+        // firebase.messaging().requestPermission().then(() => { });
+        // firebase.storage().ref('/path/to/ref').getDownloadURL().then(() => { });
+        // firebase.analytics(); // call to activate
+        // firebase.analytics().logEvent('tutorial_completed');
+        // firebase.performance(); // call to activate
+        //
+        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
+
+        try {
+          let app = firebase.app();
+          let features = [
+            'auth', 
+            'database', 
+            'firestore',
+            'functions',
+            'messaging', 
+            'storage', 
+            'analytics', 
+            'remoteConfig',
+            'performance',
+          ].filter(feature => typeof app[feature] === 'function');
+          loadEl.textContent = `Firebase SDK loaded with ${features.join(', ')}`;
+        } catch (e) {
+          console.error(e);
+          loadEl.textContent = 'Error loading the Firebase SDK, check the console.';
+        }
+      });
+    </script>
+  </body>
+</html>
+</file>
+
+<file path="package.json">
+{
+  "name": "crud-fb-react",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@testing-library/jest-dom": "^5.16.2",
+    "@testing-library/react": "^12.1.4",
+    "@testing-library/user-event": "^13.5.0",
+    "bootstrap": "^5.1.3",
+    "firebase": "^9.6.9",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-router-dom": "^6.2.2",
+    "react-scripts": "5.0.0",
+    "sweetalert2": "^11.4.6",
+    "sweetalert2-react-content": "^4.2.0",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
+</file>
+
+<file path="public/index.html">
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Web site created using create-react-app"
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />   
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    
+    <title>React App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.0/css/all.min.css" integrity="sha512-10/jx2EXwxxWqCLX/hHth/vu2KY3jCF70dCQB8TSgNjbCVAC/8vai53GfMDrO2Emgwccf2pJqxct9ehpzG+MTw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>    
+  </body>
+</html>
+</file>
+
+<file path="public/manifest.json">
+{
+  "short_name": "React App",
+  "name": "Create React App Sample",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
+</file>
+
+<file path="public/robots.txt">
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow:
+</file>
+
+<file path="README.md">
+# Getting Started with Create React App
+
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+
+## Available Scripts
+
+In the project directory, you can run:
+
+### `npm start`
+
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
+
+### `npm test`
+
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+
+### `npm run build`
+
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
+
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
+
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+
+### `npm run eject`
+
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+
+## Learn More
+
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+
+To learn React, check out the [React documentation](https://reactjs.org/).
+
+### Code Splitting
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+
+### Analyzing the Bundle Size
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+
+### Making a Progressive Web App
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+
+### Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+### Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+</file>
+
+<file path="src/App.css">
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+</file>
+
+<file path="src/App.js">
+import './App.css';
+//importamos nuestros componentes
+import Show from './components/Show';
+import Create from './components/Create';
+import Edit from './components/Edit';
+
+//importamos el router
+import {BrowserRouter, Route, Routes} from 'react-router-dom'
+
+function App() {
+  return (
+    <div className="App">    
+     <BrowserRouter>
+      <Routes>
+        <Route path='/' element={ <Show /> } />
+        <Route path='/create' element={ <Create /> } />
+        <Route path='/edit/:id' element={ <Edit /> } />
+      </Routes>
+     </BrowserRouter> 
+    </div>
+  );
+}
+
+export default App;
+</file>
+
+<file path="src/components/Create.js">
+import React, { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
+import { collection, addDoc } from 'firebase/firestore'
+import { db } from '../firebaseConfig/firebase'
+
+const Create = () => {
+  const [ description, setDescription ] = useState('')
+  const [ stock, setStock ] = useState(0)
+  const navigate = useNavigate()
+
+  const productsCollection = collection(db, "products")
+
+  const store = async (e) => {
+    e.preventDefault()
+    await addDoc( productsCollection, { description: description, stock: stock } )
+    navigate('/')
+    //console.log(e.target[0].value)
+  }
+
+  return (
+    <div className='container'>
+        <div className='row'>
+            <div className='col'>
+                <h1>Create Product</h1>
+                 <form onSubmit={store}>
+                    <div className='mb-3'>
+                        <label className='form-label'>Description</label>
+                        <input
+                            value={description}
+                            onChange={ (e) => setDescription(e.target.value)} 
+                            type="text"
+                            className='form-control'
+                        />
+                    </div>  
+                    <div className='mb-3'>
+                        <label className='form-label'>Stock</label>
+                        <input
+                            value={stock}
+                            onChange={ (e)=> setStock(e.target.value)} 
+                            type="number"
+                            className='form-control'
+                        />                 
+                    </div>  
+                    <button type='submit' className='btn btn-primary'>Store</button>
+                 </form>   
+            </div>
+        </div>
+    </div> 
+  )
+}
+
+export default Create
+</file>
+
+<file path="src/components/Edit.js">
+import { useEffect, useState } from "react"
+import { useNavigate, useParams } from "react-router-dom"
+import { getDoc, updateDoc, doc } from "firebase/firestore"
+import { db } from "../firebaseConfig/firebase"
+
+const Edit = () => {
+    const [ description, setDescription ] = useState('')
+    const [ stock, setStock ] = useState(0)
+
+    const navigate = useNavigate()    
+    const {id} = useParams()
+
+    const update = async (e) => {
+        e.preventDefault()
+        const product = doc(db, "products", id)
+        const data = {description: description, stock: stock}
+        await updateDoc(product, data)
+        navigate('/')
+    }
+
+    const getProductById = async (id) => {
+        const product = await getDoc( doc(db, "products", id) )
+        if(product.exists()) {
+            //console.log(product.data())
+            setDescription(product.data().description)    
+            setStock(product.data().stock)
+        }else{
+            console.log('El producto no existe')
+        }
+    }
+
+    useEffect( () => {
+        getProductById(id)
+        // eslint-disable-next-line
+    }, [])
+
+    return (
+        <div className='container'>
+        <div className='row'>
+            <div className='col'>
+                <h1>Edit Product</h1>
+                 <form onSubmit={update}>
+                    <div className='mb-3'>
+                        <label className='form-label'>Description</label>
+                        <input
+                            value={description}
+                            onChange={ (e) => setDescription(e.target.value)} 
+                            type="text"
+                            className='form-control'
+                        />
+                    </div>  
+
+                    <div className='mb-3'>
+                        <label className='form-label'>Stock</label>
+                        <input
+                            value={stock}
+                            onChange={ (e)=> setStock(e.target.value)} 
+                            type="number"
+                            className='form-control'
+                        />                 
+                    </div>  
+                    <button type='submit' className='btn btn-primary'>Update</button>
+                 </form>   
+            </div>
+        </div>
+    </div> 
+    )
+}
+
+export default Edit
+</file>
+
+<file path="src/components/Show.js">
+import React, { useState, useEffect } from 'react'
+import { Link } from 'react-router-dom'
+import {collection, getDocs, getDoc, deleteDoc, doc} from 'firebase/firestore'
+import { db } from '../firebaseConfig/firebase'
+import Swal from 'sweetalert2'
+import withReactContent from 'sweetalert2-react-content'
+import { async } from '@firebase/util'
+const MySwal = withReactContent(Swal)
+
+const Show = () => {
+  //1 - configuramos los hooks
+  const [products, setProducts] = useState( [] )
+
+  //2 - referenciamos a la DB firestore
+  const productsCollection = collection(db, "products")
+
+  //3 - Funcion para mostrar TODOS los docs
+  const getProducts = async ()   => {
+   const data = await getDocs(productsCollection)
+   //console.log(data.docs)
+   setProducts(
+       data.docs.map( (doc) => ( {...doc.data(),id:doc.id}))
+   )
+   //console.log(products)
+  }
+  //4 - Funcion para eliminar un doc
+  const deleteProduct = async (id) => {
+   const productDoc = doc(db, "products", id)
+   await deleteDoc(productDoc)
+   getProducts()
+  }
+  //5 - Funcion de confirmacion para Sweet Alert 2
+  const confirmDelete = (id) => {
+    MySwal.fire({
+      title: '¿Elimina el producto?',
+      text: "You won't be able to revert this!",
+      icon: 'warning',
+      showCancelButton: true,
+      confirmButtonColor: '#d33',
+      cancelButtonColor: '#3085d6',
+      confirmButtonText: 'Yes, delete it!'
+    }).then((result) => {
+      if (result.isConfirmed) { 
+        //llamamos a la fcion para eliminar   
+        deleteProduct(id)               
+        Swal.fire(
+          'Deleted!',
+          'Your file has been deleted.',
+          'success'
+        )
+      }
+    })    
+  }
+  //6 - usamos useEffect
+  useEffect( () => {
+    getProducts()
+    // eslint-disable-next-line
+  }, [] )
+  //7 - devolvemos vista de nuestro componente
+  return (
+    <>
+    <div className='container'>
+      <div className='row'>
+        <div className='col'>
+          <div className="d-grid gap-2">
+            <Link to="/create" className='btn btn-secondary mt-2 mb-2'>Create</Link>    
+          </div>
+          <table className='table table-dark table-hover'>
+            <thead>
+              <tr>
+                <th>Description</th>
+                <th>Stock</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              { products.map( (product) => (
+                <tr key={product.id}>
+                  <td>{product.description}</td>
+                  <td>{product.stock}</td>
+                  <td>
+                    <Link to={`/edit/${product.id}`} className="btn btn-light"><i className="fa-solid fa-pencil"></i></Link>
+                    <button onClick={ () => { confirmDelete(product.id) } } className="btn btn-danger"><i className="fa-solid fa-trash"></i></button>
+                  </td>
+                </tr>                
+              )) }
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    </>
+  )
+}
+
+export default Show
+</file>
+
+<file path="src/firebaseConfig/firebase.js">
+import { initializeApp } from "firebase/app";
+
+import { getFirestore } from '@firebase/firestore'
+
+/*const firebaseConfig = {
+  apiKey: "Aquí vienen tus datos",
+  authDomain: "Aquí vienen tus datos",
+  projectId: "Aquí vienen tus datos",
+  storageBucket: "Aquí vienen tus datos",
+  messagingSenderId: "Aquí vienen tus datos",
+  appId: "Aquí vienen tus datos"
+};*/
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCSLLvgzfCAp6W21XKHIM2CHvQ8PsJDeoA",
+  authDomain: "projectnew-434aa.firebaseapp.com",
+  projectId: "projectnew-434aa",
+  storageBucket: "projectnew-434aa.firebasestorage.app",
+  messagingSenderId: "648308724269",
+  appId: "1:648308724269:web:6badd8f33b9e4e735e9ea4",
+  measurementId: "G-CPZKX1H2ZM"
+};
+
+
+const app = initializeApp(firebaseConfig);
+
+export const db = getFirestore(app)
+</file>
+
+<file path="src/index.css">
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+</file>
+
+<file path="src/index.js">
+import React from 'react';
+import ReactDOM from 'react-dom';
+import './index.css';
+import App from './App';
+
+//importamos bootstrap
+import 'bootstrap/dist/css/bootstrap.min.css'
+
+ReactDOM.render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>,
+  document.getElementById('root')
+);
+</file>
+
+</files>
